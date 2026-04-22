@@ -1,0 +1,187 @@
+:root { 
+    --primary: #2e97d8;
+    --dark: #305081;
+    --gray: #75b0da;
+    --text: #000000;
+    --white: #fff;
+}
+
+/* RESET */
+* {
+    margin: 0; Mengatur keseimbangan Web
+    padding: 0; Mengatur Keseimbanghan
+    box-sizing: border-box; menentukan lebar dan tinggi suatu elemen
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; Mengatur font Text
+    line-height: 1.6; mengature jarak teks dalam suatu Elemen
+    color: var(--text);
+}
+
+/* HEADER */
+header {
+    background: var(--dark);
+    padding: 15px 0; Memberikan jarak X dan Y suatu elemen
+    position: sticky; untuk membuat web itu jika digeser ikut geser
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto; memberikan ruang kosong suatu elemen secara automatis
+    display: flex; untuk simpan suatu elemen menjadi berjejer
+    justify-content: space-between; mengatur perataan item
+    align-items: center; menghatu
+}
+
+.logo {
+    color: var(--white); 
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(to right, var(--primary), #393e46);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    outline: 3px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: var(--white);
+    color: var(--primary);
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+/* SECTION GENERAL */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* SKILLS */
+.skills {
+    background: linear-gradient(to right, rgb(81, 133, 230), rgb(255, 255, 255));
+}
+
+.skill {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.progress {
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 20px;
+    background: var(--primary);
+}
+
+.html { width: 90%; }
+.css { width: 80%; }
+.js { width: 65%; }
+
+/* PROJECTS */
+.project-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.project-card {
+    background: linear-gradient(rgb(60, 168, 222), rgb(255, 255, 255));
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTACT */
+.contact {
+    background: linear-gradient(rgb(253, 254, 255), rgb(49, 104, 232));
+}
+
+form { 
+    max-width: 400px;
+    margin: auto; untuk mengisi ruang kosong dalam suatu elemen atomatis
+}
+
+form input,
+form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+button {
+    padding: 10px;
+    width: 100%;
+    background: var(--primary);
+    color: var(--white); Warna teks sesuai root
+    border: none;
+    border-radius: 5px; Ujungnya jadi tumpul
+    cursor: pointer; Jika Kena Cursor, Variabel ini akan bekerja
+}
+
+button:hover {
+    opacity: 0.9; Mengatur Tingkat Transparan----
+}
+
+/* FOOTER */
+footer {
+    background: rgb(49, 104, 232);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+}
